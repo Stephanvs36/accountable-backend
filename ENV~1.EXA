@@ -1,0 +1,28 @@
+# ─── Server ────────────────────────────────────────────
+PORT=3000
+
+# ─── Security ──────────────────────────────────────────
+# A random string to protect partner-facing API endpoints
+# Generate one with: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+API_KEY=change_me_to_a_random_string
+
+# ─── Email (SMTP) ───────────────────────────────────────
+# Option A: Gmail (free, 500/day)
+#   1. Enable 2FA on your Google account
+#   2. Generate an App Password: https://myaccount.google.com/apppasswords
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=yourname@gmail.com
+SMTP_PASS=your_app_password_here
+
+# Option B: Brevo (formerly Sendinblue) — 300 free emails/day
+# SMTP_HOST=smtp-relay.brevo.com
+# SMTP_PORT=587
+# SMTP_USER=your_brevo_login_email
+# SMTP_PASS=your_brevo_smtp_key
+
+# Option C: Resend.com — 3,000 free emails/month
+# SMTP_HOST=smtp.resend.com
+# SMTP_PORT=465
+# SMTP_USER=resend
+# SMTP_PASS=re_your_resend_api_key
